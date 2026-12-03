@@ -45,9 +45,9 @@ class TradesForm
                     ->columnSpanFull()
                     ->hiddenOn('create'),
                 Textarea::make('note_transcript')
-                    ->default('Daily: manipulation high / low di tanggal, bias long/short, target di relevant high / low di 
-7H: asia , london ,
-Entry: (jelaskan.. stop dimana?)')
+                    ->default('Daily: manipulation high / low di tanggal , bias long / short 
+7H: asia 18:00  , london 01:00 ,
+Entry: ')
                     ->rows(10)
                     ->columnSpanFull(),
                 Select::make('am_method_aligned')
